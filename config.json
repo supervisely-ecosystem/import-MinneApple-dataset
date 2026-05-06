@@ -1,6 +1,7 @@
 {
   "name": "Import MinneApple dataset",
   "type": "app",
+  "instance_version": "6.15.60",
   "categories": [
     "Images"
   ],
